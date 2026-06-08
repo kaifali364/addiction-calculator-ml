@@ -1,0 +1,19 @@
+# Node dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# Python caching & environments
+**/__pycache__/
+**/*.pyc
+venv/
+.venv/
+env/
+.env
+
+# System & logs
+.DS_Store
+Thumbs.db
+*.log
+.gemini/
+antigravity/
